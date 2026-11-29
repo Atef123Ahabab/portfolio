@@ -176,4 +176,36 @@ export const projects: Project[] = [
     featured: true,
     year: 2025,
   },
+  {
+    id: "genoformer-lite",
+    title: "Genoformer-Lite: Genomic Language Model for Disease Risk Prediction",
+    description:
+      "A lightweight BERT-based genomic language model that predicts disease risk (e.g., CAD, Type 2 Diabetes, Breast Cancer) directly from raw DNA sequences using 6-mer tokenization and Masked Language Modeling.",
+    tech: ["Python", "PyTorch", "HuggingFace", "Streamlit", "Pytest", "Playwright", "GitHub Actions"],
+    highlights: [
+      "~89M parameter GenomicBERT (12 layers, 768 hidden size)",
+      "Interpretable AI with real-time attention visualizations",
+      "Production-ready CI/CD via GitHub Actions",
+      "Robust testing: Pytest for backend logic + Playwright for UI",
+    ],
+    images: [
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/01_landing_page.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/03_prediction_results.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/05_results_dashboard.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/06_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/07_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/08_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/09_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/10_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/11_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/12_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/13_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/14_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/15_screenshot.png`,
+      `${import.meta.env.BASE_URL}projects/genoformer-lite/16_screenshot.png`
+    ],
+    github: "https://github.com/Atef123Ahabab/genoformer-lite",
+    featured: true,
+    year: 2025,
+  },
 ];

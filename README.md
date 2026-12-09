@@ -1,98 +1,244 @@
-# Atef Ahabab — Portfolio
+# 🚀 Atef Ahabab — Personal Portfolio
 
-A personal portfolio website for **Atef Ahabab**, an Oracle Cloud Infrastructure 2025 Certified DevOps Professional. This single-page application (SPA) showcases projects across Cloud, AI/ML, QA Automation, and Full-Stack Engineering.
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animations-0055FF?logo=framer&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Deployed-222222?logo=githubpages&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white)
+![License](https://img.shields.io/badge/Portfolio-Personal-blue)
 
-**Live Site:** [https://atef123ahabab.github.io/portfolio/](https://atef123ahabab.github.io/portfolio/)
+**Cloud & DevOps | AI/ML | QA Automation | Full-Stack Engineering**
 
-## 🚀 Tech Stack
+**Live Portfolio:** [atef123ahabab.github.io/portfolio](https://atef123ahabab.github.io/portfolio/)
 
-*   **Framework:** React 18 + TypeScript + Vite
-*   **Styling:** Tailwind CSS (Custom dark theme with a "Shelley-style" warm red accent)
-*   **Animations:** Framer Motion (Scroll-triggered reveals, typing effects, carousels)
-*   **Icons:** Lucide React
-*   **Fonts:** Fontsource (Inter, Space Grotesk, JetBrains Mono)
-*   **Linting:** Oxlint
-*   **Deployment:** GitHub Pages (via GitHub Actions)
+## 📖 Project Overview
+
+A modern, responsive personal portfolio website built to showcase my technical skills, professional certifications, academic background, and software engineering projects.
+
+The portfolio highlights my experience and interests across **Cloud Computing, DevOps, Artificial Intelligence, Machine Learning, Software Quality Assurance, and Full-Stack Development**.
+
+Built as a single-page application (SPA) using React, TypeScript, and Vite, with smooth animations, a custom dark theme, and responsive layouts.
+
+## ✨ Key Features
+
+- **Responsive Navigation:** Sticky navbar with active-section highlighting and mobile hamburger menu.
+- **Dynamic Hero Section:** Animated typing effects showcasing different professional roles, profile image, and social links.
+- **About Me:** Personal introduction with professional statistics and background.
+- **Skills Matrix:** Organized technical skills covering programming, testing, automation, API testing, and Cloud/DevOps.
+- **Project Showcase:** Featured projects with alternating layouts, GitHub links, and live demonstrations.
+- **Image Carousels:** Interactive project screenshot galleries with navigation arrows and dot indicators.
+- **Oracle Certifications:** Dedicated certification section featuring 8 Oracle Cloud and Data-related credentials.
+- **Professional Training:** Additional industry training and certifications, including Ostad SQA.
+- **Education Timeline:** Academic background displayed in a clean timeline layout.
+- **Contact Section:** Direct email, social media links, and location information.
+- **Dark Theme:** Minimal dark interface with warm red accents, custom typography, gradients, and subtle textures.
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|---|---|
+| Frontend | React 18, TypeScript |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Animations | Framer Motion |
+| Icons | Lucide React |
+| Typography | Fontsource |
+| Fonts | Inter, Space Grotesk, JetBrains Mono |
+| Linting | Oxlint |
+| Deployment | GitHub Pages |
+| CI/CD | GitHub Actions |
 
 ## 📂 Project Structure
 
+```text
 portfolio/
+│
 ├── public/
-│   ├── certs/                  # PDF files for Oracle and Ostad certifications
+│   ├── certs/                  # Oracle and Ostad certification PDFs
 │   └── projects/               # Project screenshot assets
+│
 ├── src/
 │   ├── components/
-│   │   ├── layout/             # Navbar, Footer
-│   │   ├── sections/           # Hero, About, Skills, Projects, Certifications, OtherCertifications, Education, Contact
+│   │   ├── layout/             # Navbar and Footer
+│   │   ├── sections/           # Portfolio sections
+│   │   │   ├── Hero
+│   │   │   ├── About
+│   │   │   ├── Skills
+│   │   │   ├── Projects
+│   │   │   ├── Certifications
+│   │   │   ├── OtherCertifications
+│   │   │   ├── Education
+│   │   │   └── Contact
+│   │   │
 │   │   └── ui/                 # ProjectCard, SectionHeader
-│   ├── data/                   # Data files (profile, projects, certifications, otherCertifications, skills, education)
-│   ├── App.tsx                 # Main layout and routing
-│   ├── index.css               # Tailwind config and custom CSS variables
-│   └── main.tsx                # React entry point
-├── tailwind.config.js          # Custom colors, fonts, and animations
-└── vite.config.ts              # Vite configuration (base path for GitHub Pages)
+│   │
+│   ├── data/                   # Portfolio content and data
+│   │
+│   ├── App.tsx                 # Main application layout
+│   ├── index.css               # Global styles and CSS variables
+│   └── main.tsx                # Application entry point
+│
+├── tailwind.config.js          # Theme, colors, fonts, animations
+├── vite.config.ts              # Vite and GitHub Pages configuration
+└── README.md
+```
 
+## 🏆 Certifications
 
-## ✨ Features Implemented
+The portfolio showcases professional certifications across Oracle Cloud Infrastructure, AI, Data Science, and Databases.
 
-1.  **Responsive Navigation:** Sticky navbar with scroll-spy highlighting the active section and a mobile hamburger menu.
-2.  **Hero Section:** Dynamic typing animation cycling through roles (DevOps Engineer, Cloud Architect, AI/ML Engineer, etc.), social links, and a profile image.
-3.  **About Section:** Narrative bio alongside quick stats (8 Oracle Certifications, 4 Major Projects, 2026 Graduation).
-4.  **Skills Matrix:** Categorized skill groups (Testing & QA, API Testing, Automation, Programming, Cloud/DevOps, etc.) rendered as clean chips.
-5.  **Project Showcase:**
-    *   Alternating layout for featured projects.
-    *   **Custom Image Carousel:** Supports multiple screenshots per project with next/prev arrows and dot indicators.
-    *   Links to GitHub repositories and live demos.
-6.  **Oracle Certifications:** A grid of 8 OCI certification cards, each linking to the official PDF.
-7.  **Professional Training:** A dedicated section for additional industry certifications (e.g., Ostad SQA).
-8.  **Education Timeline:** Clean, minimal timeline of academic background.
-9.  **Contact Section:** Direct mailto link, social icons, and location.
-10. **Dark Mode Aesthetic:** Deep `#0a0a0a` backgrounds, custom typography, and subtle grain/gradient textures.
+### Oracle Cloud Infrastructure – 2025
 
-## 🏆 Certifications & Projects Listed
+- Oracle Cloud Infrastructure 2025 Certified DevOps Professional
+- Oracle Cloud Infrastructure 2025 Certified Generative AI Professional
+- Oracle Cloud Infrastructure 2025 Certified Multicloud Architect Professional
+- Oracle Cloud Infrastructure 2025 Certified Data Science Professional
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
 
-### Certifications
-*   **Oracle Cloud Infrastructure 2025:**
-    *   DevOps Professional
-    *   Generative AI Professional
-    *   Multicloud Architect Professional
-    *   Data Science Professional
-    *   AI Foundations Associate
-    *   Foundations Associate
-*   **Data & Databases:**
-    *   MySQL HeatWave Implementation Certified Associate
-    *   Oracle Data Platform 2025 Foundations Associate
-*   **Professional Training:**
-    *   SQA: Manual & Automation Testing (Ostad)
+### Data & Database Certifications
 
-### Key Projects
-*   **AI-Powered Resume Screener:** Semi-automated recruitment tool using Qwen 27B (Groq) to score and rank resumes. (Python, Streamlit, pytest).
-*   **Resume & Job Portal Control Center:** Full-stack platform with 22 REST endpoints and comprehensive Playwright/Newman testing suites. (React, Node.js, MongoDB).
-*   **Any Car Solution:** Production-ready MERN car rental platform with real-time chat, AI assistant, and end-to-end QA automation. (React 19, Express 5, Socket.io).
-*   **Unsupervised Neural Network for Music Generation:** Deep learning models (LSTM, VAE, Transformer) generating symbolic music from the MAESTRO dataset. (PyTorch).
+- MySQL HeatWave Implementation Certified Associate
+- Oracle Data Platform 2025 Foundations Associate
 
-## 🛠️ Local Development
+### Professional Training
 
-1.  **Clone the repository:**
-    git clone https://github.com/Atef123Ahabab/portfolio.git
-    cd portfolio
-2.  **Install dependencies:**
-    npm install
-3.  **Run the development server:**
-    npm run dev
-    Open http://localhost:5173 to view the site.
-4.  **Build for production:**
-    npm run build
+- Software Quality Assurance – Manual & Automation Testing (Ostad)
+
+## 💻 Featured Projects
+
+### 1. AI-Powered Resume Screener
+
+A semi-automated recruitment tool that uses AI to analyze, score, and rank resumes against job requirements.
+
+**Technologies:** Python, Streamlit, Qwen 27B, Groq, pytest.
+
+### 2. Resume & Job Portal Control Center
+
+A full-stack recruitment platform featuring 22 REST API endpoints and comprehensive UI/API automation testing.
+
+**Technologies:** React, Node.js, MongoDB, Playwright, Newman.
+
+### 3. Any Car Solution
+
+A production-ready MERN-based car rental platform featuring real-time communication, an AI assistant, and end-to-end QA automation.
+
+**Technologies:** React 19, Express 5, Socket.io, MongoDB.
+
+### 4. Unsupervised Neural Network for Music Generation
+
+A deep learning project exploring symbolic music generation using multiple neural network architectures trained on the MAESTRO dataset.
+
+**Technologies:** Python, PyTorch, LSTM, VAE, Transformer.
+
+## 🎨 Design & UI Highlights
+
+- Custom dark color palette with `#0a0a0a` background.
+- Warm red accent colors inspired by the Shelley-style aesthetic.
+- Inter, Space Grotesk, and JetBrains Mono typography.
+- Smooth scroll-triggered animations.
+- Interactive project image carousels.
+- Responsive layouts for desktop, tablet, and mobile.
+- Subtle grain and gradient visual effects.
+
+## ⚙️ Local Development
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Atef123Ahabab/portfolio.git
+
+cd portfolio
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Start Development Server
+
+```bash
+npm run dev
+```
+
+Open the following URL in your browser:
+
+```text
+http://localhost:5173
+```
+
+### 4. Build for Production
+
+```bash
+npm run build
+```
+
+The production-ready files will be generated inside the `dist/` directory.
 
 ## 🚀 Deployment
 
-This project is configured for **GitHub Pages**. Pushing to the `main` branch triggers a GitHub Actions workflow that builds the Vite app and deploys the `dist` folder to the `gh-pages` environment.
+The portfolio is deployed using **GitHub Pages** with GitHub Actions.
 
-*Note: Ensure `vite.config.ts` has the correct `base` path set to `"/portfolio/"` for GitHub Pages to load assets correctly.*
+### Deployment Workflow
 
-## 📄 License & Credits
+1. Push changes to the `main` branch.
+2. GitHub Actions triggers the deployment workflow.
+3. Vite builds the React application.
+4. The generated `dist/` directory is deployed to GitHub Pages.
+5. The updated portfolio becomes available online.
 
-*   Designed and built by **Atef Ahabab**.
-*   Icons by [Lucide](https://lucide.dev/).
-*   Fonts by [Fontsource](https://fontsource.org/).
-*   Animations by [Framer Motion](https://www.framer.com/motion/).
+**Important Configuration:**
+
+Make sure the `vite.config.ts` file contains the correct base path:
+
+```typescript
+export default defineConfig({
+  base: '/portfolio/',
+  // Other configurations
+})
+```
+
+This ensures that static assets load correctly when hosted under the GitHub Pages repository URL.
+
+## 🔗 Important Links
+
+- **Live Portfolio:** https://atef123ahabab.github.io/portfolio/
+- **GitHub Profile:** https://github.com/Atef123Ahabab
+- **Portfolio Repository:** https://github.com/Atef123Ahabab/portfolio
+
+## 👨‍💻 About Me
+
+**Atef Ahabab**
+
+Oracle Cloud Infrastructure 2025 Certified DevOps Professional.
+
+Interested in building scalable cloud solutions, intelligent AI-powered applications, reliable software systems, and automated testing frameworks.
+
+**Areas of Interest:**
+- Cloud Computing & DevOps
+- Artificial Intelligence & Machine Learning
+- Software Quality Assurance & Test Automation
+- Full-Stack Web Development
+- API Development & Testing
+
+## 📄 Credits & Acknowledgements
+
+- Designed and developed by **Atef Ahabab**.
+- Icons provided by [Lucide](https://lucide.dev/).
+- Fonts provided by [Fontsource](https://fontsource.org/).
+- Animations powered by [Framer Motion](https://www.framer.com/motion/).
+- Hosted using [GitHub Pages](https://pages.github.com/).
+
+---
+
+⭐ **Thanks for visiting my portfolio!** Feel free to explore my projects, certifications, and technical work.
